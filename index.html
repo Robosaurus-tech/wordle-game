@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wordle (4-letter, Blue Theme)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Wordle <span class="variant">4</span></h1>
+      <div class="spacer"></div>
+      <div class="info" id="info"></div>
+    </header>
+
+    <main>
+      <div id="board" class="board" aria-label="Word grid" role="grid"></div>
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+      <div class="controls">
+        <button id="play-again" class="play-again" hidden>Play Again</button>
+      </div>
+      <div id="keyboard" class="keyboard" aria-label="On-screen keyboard"></div>
+    </main>
+
+    <footer class="footer">
+      <span>4-letter, single-vowel answers. 6 guesses.</span>
+    </footer>
+  </div>
+
+  <script src="words.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
